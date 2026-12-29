@@ -1,56 +1,114 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>SpokenVault Terms of Use (EULA)</title>
-  <style>
-    :root { --bg: #0f1115; --card: #181b22; --text: #f3f4f6; --muted: #9ca3af; --accent: #D96B43; --border: #2a2f3a; }
-    @media (prefers-color-scheme: light) {
-      :root { --bg: #fafafa; --card: #ffffff; --text: #111827; --muted: #4b5563; --accent: #D96B43; --border: #e5e7eb; }
-    }
-    body { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; margin: 0; padding: 32px 20px; }
-    main { max-width: 720px; margin: 0 auto; }
-    h1 { font-size: 2rem; margin-bottom: 0.25rem; }
-    h2 { font-size: 1.2rem; margin-top: 2rem; }
-    .subtitle { color: var(--muted); margin-top: 0; }
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    nav { display: flex; gap: 18px; margin: 16px 0 28px; font-weight: 500; }
-    footer { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.9rem; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terms of Use (EULA) — SpokenVault</title>
+<meta name="description" content="The terms for using SpokenVault and purchasing SpokenVault Pro.">
+<meta name="theme-color" content="#D96B43">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23D96B43'/%3E%3Cpath d='M8 13v6M13 9v14M18 6v20M23 12v8' stroke='white' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+:root { --ink:#1a1614; --muted:#665d58; --line:#e6e1dd; --page:#fff; --tint:#fdf2ee; --accent:#D96B43; --link:#b34d2b; }
+@media (prefers-color-scheme: dark) { :root { --ink:#f2eeec; --muted:#b0a6a0; --line:#3a322e; --page:#14110f; --tint:#281d18; --link:#ee946f; } }
+* { box-sizing:border-box; }
+body { margin:0; padding:48px 24px 72px; background:var(--page); color:var(--ink); font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; -webkit-font-smoothing:antialiased; }
+.wrap { max-width:720px; margin:0 auto; }
+.brand { display:flex; align-items:center; gap:12px; color:var(--ink); font-size:19px; font-weight:650; text-decoration:none; margin-bottom:36px; }
+h1 { font-size:34px; line-height:1.2; letter-spacing:-.8px; margin:0 0 12px; }
+h2 { font-size:20px; line-height:1.35; margin:32px 0 10px; }
+p,li { margin:0 0 14px; }
+ul { padding-left:24px; }
+a { color:var(--link); text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:3px; overflow-wrap:anywhere; }
+a:focus-visible { outline:2px solid var(--accent); outline-offset:3px; border-radius:2px; }
+.lead,.date { color:var(--muted); }
+nav { display:flex; flex-wrap:wrap; gap:8px 22px; margin:22px 0 30px; padding:14px 0; border-top:3px solid var(--accent); border-bottom:1px solid var(--line); font-weight:500; }
+nav a { text-decoration:none; }
+nav a[aria-current=page] { color:var(--ink); text-decoration:underline; text-decoration-color:var(--accent); text-decoration-thickness:2px; }
+.contact { background:var(--tint); border-radius:12px; padding:22px 24px; margin:24px 0; }
+.contact :first-child { margin-top:0; } .contact :last-child { margin-bottom:0; }
+.email { font-size:20px; font-weight:600; }
+.table { overflow-x:auto; }
+table { width:100%; border-collapse:collapse; font-size:16px; }
+th,td { text-align:left; padding:11px 10px; border-bottom:1px solid var(--line); vertical-align:top; }
+th { background:var(--tint); }
+footer { margin-top:52px; padding-top:22px; border-top:1px solid var(--line); color:var(--muted); font-size:15px; }
+footer p { margin:0 0 6px; }
+@media(max-width:500px) { body { padding:28px 18px 56px; font-size:16px; } h1 { font-size:28px; } .contact { padding:18px; } th,td { padding:9px 6px; } }
+</style>
 </head>
 <body>
-  <main>
-    <h1>Terms of Use (EULA)</h1>
-    <p class="subtitle">Terms governing your use of SpokenVault and SpokenVault Pro subscriptions.</p>
-    <nav>
-      <a href="./">Support</a>
-      <a href="./privacy.html">Privacy Policy</a>
-      <a href="./terms.html">Terms of Use</a>
-    </nav>
+<div class="wrap">
+<header>
+<a class="brand" href="./"><svg width="38" height="38" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#D96B43"/><path d="M8 13v6M13 9v14M18 6v20M23 12v8" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/></svg><span>SpokenVault</span></a>
+<h1>Terms of Use (EULA)</h1>
+<p class="lead">The terms for using SpokenVault and purchasing SpokenVault Pro.</p>
+<p class="date">Effective date: December 29, 2026</p>
+<nav aria-label="SpokenVault pages"><a href="./">Support</a><a href="./privacy.html">Privacy Policy</a><a href="./terms.html" aria-current="page">Terms of Use</a></nav>
+</header>
+<main>
 
-    <h2>License Agreement</h2>
-    <p>SpokenVault is licensed to you under Apple's Standard Licensed Application End User License Agreement (EULA), available at <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">https://www.apple.com/legal/internet-services/itunes/dev/stdeula/</a>.</p>
+<h2>Agreement and license</h2>
+<p>These terms apply to your use of SpokenVault, provided by Delta X Technology Corp. By downloading or using the app, you agree to these terms and acknowledge our <a href="./privacy.html">Privacy Policy</a>.</p>
+<p>SpokenVault is licensed to you, not sold, under <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple&rsquo;s Standard Licensed Application End User License Agreement (EULA)</a>. These terms add details about SpokenVault&rsquo;s plans and use. If there is a conflict regarding the license or Apple&rsquo;s rights, Apple&rsquo;s standard EULA controls.</p>
 
-    <h2>Subscriptions &amp; In-App Purchases</h2>
-    <ul>
-      <li><strong>SpokenVault Pro Monthly</strong> and <strong>SpokenVault Pro Yearly</strong> are auto-renewable subscriptions.</li>
-      <li><strong>SpokenVault Pro Lifetime</strong> is a one-time non-consumable purchase.</li>
-      <li>Payment is charged to your Apple Account at confirmation of purchase.</li>
-      <li>Auto-renewable subscriptions automatically renew unless canceled at least 24 hours before the end of the current billing period. Your account will be charged for renewal within 24 hours prior to the end of the current period.</li>
-      <li>You can manage or cancel your subscription at any time in your iPhone's Settings under Apple Account &rarr; Subscriptions.</li>
-    </ul>
+<h2>Free tier</h2>
+<p>The free tier includes unlimited recording and transcription and <strong>15 AI summaries per calendar month</strong>. The monthly allowance resets at the beginning of each calendar month. When you reach the limit, you can still record, import, and save notes; those notes are saved without a generated summary. Free users can also copy notes as Markdown.</p>
 
-    <h2>Your Content</h2>
-    <p>You retain full ownership of all audio recordings, transcripts, summaries, and notes you create with SpokenVault. You are responsible for ensuring you have consent before recording other people where required by local law.</p>
+<h2>SpokenVault Pro</h2>
+<p>SpokenVault Pro includes unlimited AI summaries, automatic topic grouping, automatic export to Obsidian, and automatic sync to Notion.</p>
+<div class="table">
+<table>
+<thead><tr><th scope="col">Plan</th><th scope="col">Price (USD)</th><th scope="col">Billing</th></tr></thead>
+<tbody>
+<tr><td>Pro Monthly</td><td>$3.99</td><td>Auto-renewing, every month</td></tr>
+<tr><td>Pro Yearly</td><td>$29.99</td><td>Auto-renewing, every year</td></tr>
+<tr><td>Pro Lifetime</td><td>$69.99</td><td>One-time purchase</td></tr>
+</tbody>
+</table>
+</div>
+<p>Prices above are United States prices. The App Store shows the price in your local currency and any applicable taxes before you confirm a purchase. Always check the price shown at purchase.</p>
 
-    <h2>Contact</h2>
-    <p>For questions regarding these terms, contact Delta X Technology Corp at <a href="mailto:admin@justin.cv">admin@justin.cv</a>.</p>
+<h2>Subscription billing and cancellation</h2>
+<ul>
+<li>Payment for the Monthly and Yearly subscriptions is charged to your Apple Account when you confirm the purchase.</li>
+<li>Subscriptions automatically renew for the same period unless you cancel at least <strong>24 hours before the end of the current period</strong>.</li>
+<li>Your Apple Account is charged for renewal within 24 hours before the end of the current period.</li>
+<li>You can manage or cancel your subscription at any time in your iPhone&rsquo;s Settings by tapping your name, then <strong>Subscriptions</strong>, or through <a href="https://apps.apple.com/account/subscriptions">Apple&rsquo;s subscription settings</a>. After cancellation, Pro remains available until the end of the current paid period.</li>
+<li>Any change to your subscription price will be handled by Apple in accordance with its terms and applicable law.</li>
+<li><strong>Lifetime</strong> is a one-time, non-consumable purchase that unlocks SpokenVault Pro for as long as the app is offered. It does not renew and charges no recurring fees.</li>
+<li>If you buy Lifetime while you have an active subscription, cancel the existing subscription yourself; buying Lifetime does not automatically cancel it.</li>
+<li>Use <strong>Restore Purchases</strong> in SpokenVault Settings or on the Pro screen to restore purchases made with the same Apple Account.</li>
+<li>Refund requests are handled by Apple. You can request a refund at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. Nothing in these terms limits your rights under consumer protection law.</li>
+</ul>
+<p>Deleting the app does not cancel a subscription.</p>
 
-    <footer>
-      Last updated December 28, 2026 &middot; Delta X Technology Corp &middot; <a href="./">Support</a> &middot; <a href="./privacy.html">Privacy Policy</a>
-    </footer>
-  </main>
+<h2>Your content</h2>
+<p>You retain ownership of the recordings, transcripts, summaries, and notes you create or import. You are responsible for the content you record, import, and share, and for obtaining any consent required by law before recording other people or confidential information. Do not use SpokenVault for unlawful purposes or to infringe others&rsquo; rights.</p>
+<p>Your notes are stored on your device. You are responsible for keeping backups or exports of important notes.</p>
+
+<h2>Automated transcription and summaries</h2>
+<p>Transcripts, summaries, action items, and topic groups are generated automatically and may contain mistakes or omit information. Check important details against the original recording. SpokenVault does not provide medical, legal, financial, or other professional advice.</p>
+
+<h2>Third-party services</h2>
+<p>Obsidian, iCloud, Notion, Apple, and RevenueCat are separate services governed by their own terms. SpokenVault is an independent app and is not affiliated with or endorsed by Obsidian or Notion.</p>
+
+<h2>Disclaimers and liability</h2>
+<p>To the extent permitted by law, SpokenVault is provided &ldquo;as is&rdquo; and &ldquo;as available.&rdquo; We do not guarantee that the app will always be error-free or uninterrupted. To the extent permitted by law, Delta X Technology Corp is not liable for indirect, incidental, or consequential damages, or for loss of data, arising from your use of the app. Some jurisdictions do not allow certain disclaimers or limitations, so parts of this section may not apply to you. These terms do not affect rights you have under applicable consumer law.</p>
+
+<h2>Apple</h2>
+<p>Your agreement is between you and Delta X Technology Corp, not Apple. Apple and its subsidiaries are third-party beneficiaries of the license terms and may enforce them against you, as described in Apple&rsquo;s standard EULA.</p>
+
+<h2>Changes to these terms</h2>
+<p>We may update these terms by posting a revised version on this page with a new effective date. Continued use after changes take effect means you accept the revised terms, subject to your rights under applicable law.</p>
+
+<h2>Contact</h2>
+<p>For questions about these terms, contact Delta X Technology Corp at <a href="mailto:admin@justin.cv">admin@justin.cv</a>.</p>
+
+</main>
+<footer>
+<p>&copy; 2026 Delta X Technology Corp &middot; Effective December 29, 2026</p>
+<p><a href="./">Support</a> &middot; <a href="./privacy.html">Privacy Policy</a> &middot; <a href="./terms.html">Terms of Use</a> &middot; <a href="mailto:admin@justin.cv">admin@justin.cv</a></p>
+</footer>
+</div>
 </body>
 </html>
